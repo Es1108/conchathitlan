@@ -1,0 +1,221 @@
+/* Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff8e8;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Tema oscuro */
+body.modo-oscuro {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.modo-oscuro header {
+    background-color: #d4a017 !important;
+}
+
+body.modo-oscuro .bg-light {
+    background-color: #2a2a2a !important;
+    color: #e0e0e0;
+}
+
+body.modo-oscuro .card {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+    border-color: #444;
+}
+
+body.modo-oscuro footer {
+    background-color: #0d0d0d !important;
+}
+
+body.modo-oscuro table {
+    color: #e0e0e0;
+}
+
+body.modo-oscuro .table-striped tbody tr:nth-of-type(odd) {
+    background-color: #2a2a2a;
+}
+
+/* Header */
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+/* Navegación */
+nav {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffc107 !important;
+}
+
+/* Tarjetas de productos */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.precio {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #d4a017;
+    margin: 0;
+}
+
+/* Productos - filtros */
+.producto {
+    transition: opacity 0.3s;
+}
+
+.producto.oculto {
+    display: none;
+}
+
+/* Formulario */
+form {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    font-weight: bold;
+    color: #555;
+}
+
+form input,
+form textarea,
+form select {
+    border: 2px solid #ddd;
+    transition: border-color 0.3s;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #ffc107;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 193, 7, 0.5);
+}
+
+/* Botones */
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+    border-color: #e0a800;
+}
+
+.btn-outline-warning {
+    color: #ffc107;
+    border-color: #ffc107;
+}
+
+.btn-outline-warning:hover {
+    background-color: #ffc107;
+    color: #333;
+}
+
+/* Tabla */
+table {
+    margin: 20px 0;
+}
+
+table thead {
+    background-color: #ffc107;
+    color: #333;
+}
+
+table tbody tr:hover {
+    background-color: #fff3cd;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Animación para mensajes */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.alert {
+    animation: aparecer 0.5s ease-in-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    nav a {
+        margin: 5px 0;
+    }
+}
+
+/* Sección destacada */
+section h3 {
+    color: #d4a017;
+    border-bottom: 3px solid #ffc107;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.img-fluid {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}

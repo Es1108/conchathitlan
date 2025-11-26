@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Productos de Panadería Conchathitlan">
+    <meta name="author" content="Equipo Conchathitlan">
+    <title>Productos - Conchathitlan</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    
+    <!-- Header -->
+    <header class="bg-warning text-dark">
+        <div class="container text-center py-4">
+            <h1>🥐 Conchathitlan 🍞</h1>
+            <p>El Imperio de las Conchas</p>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container d-flex justify-content-center align-items-center">
+            <ul class="navbar-nav d-flex flex-row">
+                <li class="nav-item mx-3">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item mx-3">
+                    <a class="nav-link active" href="productos.html">Productos</a>
+                </li>
+                <li class="nav-item mx-3">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+            </ul>
+            <button id="botonTema" class="btn btn-outline-light btn-sm ms-3">🌙 Modo Oscuro</button>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="container my-5">
+        
+        <h2 class="text-center mb-4">Nuestro Menú</h2>
+
+        <!-- Filtro de categorías -->
+        <div class="text-center mb-4">
+            <button class="btn btn-warning" onclick="mostrarTodos()">Todos</button>
+            <button class="btn btn-outline-warning" onclick="filtrarCategoria('dulce')">Pan Dulce</button>
+            <button class="btn btn-outline-warning" onclick="filtrarCategoria('salado')">Pan Salado</button>
+            <button class="btn btn-outline-warning" onclick="filtrarCategoria('especial')">Especiales</button>
+        </div>
+
+        <!-- Productos -->
+        <section class="row" id="listaProductos">
+            
+            <!-- Pan Dulce -->
+            <div class="col-4 mb-4 producto dulce">
+                <div class="card h-100">
+                    <img src="https://mbmarcobeteta.com/wp-content/uploads/2024/04/358394954_301614049100969_5484623618029842229_n.webp" class="card-img-top" alt="Conchas">
+                    <div class="card-body">
+                        <h5 class="card-title">Conchas</h5>
+                        <p class="card-text">Chocolate y vainilla</p>
+                        <p class="precio">$8.00 c/u</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 mb-4 producto dulce">
+                <div class="card h-100">
+                    <img src="https://i.ytimg.com/vi/ScPvcV_XiL0/maxresdefault.jpg" class="card-img-top" alt="Cuernos">
+                    <div class="card-body">
+                        <h5 class="card-title">Cuernos</h5>
+                        <p class="card-text">Mantequilla fresca</p>
+                        <p class="precio">$10.00 c/u</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 mb-4 producto dulce">
+                <div class="card h-100">
+                    <img src="https://inmamamaggieskitchen.com/wp-content/uploads/2021/01/Orejas-Elephant-Ears-Recipe.jpg" class="card-img-top" alt="Orejas">
+                    <div class="card-body">
+                        <h5 class="card-title">Orejas</h5>
+                        <p class="card-text">Crujientes y azucaradas</p>
+                        <p class="precio">$12.00 c/u</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 mb-4 producto dulce">
+                <div class="card h-100">
+                    <img src="https://coreculinario.com/wp-content/uploads/2022/05/DONAS-01-1024x683.jpg" class="card-img-top" alt="Donas">
+                    <div class="card-body">
+                        <h5 class="card-title">Donas</h5>
+                        <p class="card-text">Glaseadas y rellenas</p>
+                        <p class="precio">$15.00 c/u</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pan Salado -->
+            <div class="col-4 mb-4 producto salado">
+                <div class="card h-100">
+                    <img src="https://www.cocinavital.mx/wp-content/uploads/2018/04/receta-de-bolillos.jpg" class="card-img-top" alt="Bolillos">
+                    <div class="card-body">
+                        <h5 class="card-title">Bolillos</h5>
+                        <p class="card-text">Recién horneados</p>
+                        <p class="precio">$3.00 c/u</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 mb-4 producto salado">
+                <div class="card h-100">
+                    <img src="https://media.elgourmet.com/recetas/cover_27hx65roaz_1200_800teleras.jpg" class="card-img-top" alt="Teleras">
+                    <div class="card-body">
+                        <h5 class="card-title">Teleras</h5>
+                        <p class="card-text">Perfectas para tortas</p>
+                        <p class="precio">$5.00 c/u</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 mb-4 producto salado">
+                <div class="card h-100">
+                    <img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/855e1eeb9373f26f7b080d53a24725aa/Derivates/88c04dbf31c66f22977e11bea46c8f4cc259a086.jpg" class="card-img-top" alt="Baguette">
+                    <div class="card-body">
+                        <h5 class="card-title">Baguette</h5>
+                        <p class="card-text">Estilo francés</p>
+                        <p class="precio">$25.00 c/u</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Especiales -->
+            <div class="col-4 mb-4 producto especial">
+                <div class="card h-100">
+                    <img src="https://www.elglobo.com.mx/cdn/shop/articles/ONL_ELG_Cover-web_Historia-Rosca_04.01.22_1_1200x.jpg?v=1641399666" class="card-img-top" alt="Rosca de Reyes">
+                    <div class="card-body">
+                        <h5 class="card-title">Rosca de Reyes</h5>
+                        <p class="card-text">Temporada enero</p>
+                        <p class="precio">$280.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 mb-4 producto especial">
+                <div class="card h-100">
+                    <img src="https://lecaroz.com/wp-content/uploads/2024/09/pan-de-muerto-tradicional-panaderia-lecaroz.jpg" class="card-img-top" alt="Pan de Muerto">
+                    <div class="card-body">
+                        <h5 class="card-title">Pan de Muerto</h5>
+                        <p class="card-text">Temporada octubre-noviembre</p>
+                        <p class="precio">$45.00 c/u</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 mb-4 producto especial">
+                <div class="card h-100">
+                    <img src="https://www.elglobo.com.mx/cdn/shop/collections/pasteles2x.png?v=1617649524" class="card-img-top" alt="Pasteles">
+                    <div class="card-body">
+                        <h5 class="card-title">Pasteles</h5>
+                        <p class="card-text">Personalizados por encargo</p>
+                        <p class="precio">Desde $350.00</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Conchathitlan - El Imperio de las Conchas. Todos los derechos reservados.</p>
+        <p>Cuernavaca, Morelos, México</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript personalizado -->
+    <script src="js/script.js"></script>
+</body>
+</html>
